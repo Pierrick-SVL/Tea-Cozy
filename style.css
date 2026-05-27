@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(0, 0, 0, 0.9);
+    color: seashell;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+}
+
+nav {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10px;
+    padding-left: 10px;
+    height: 69px;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 0.9);
+    border-bottom: 1px solid seashell;
+}
+
+nav img {
+    height: 50px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+nav li {
+    list-style: none;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.header-bottom-part {
+    display: flex;
+    align-items: center;
+    padding-top: 69px;
+    background: url(/images/img-mission-background.jpg) center;
+    height: 700px;
+}
+
+.header-bottom-text {
+    background-color: rgb(0, 0, 0, 0.9);
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+}
+
+.header-bottom-text h2 {
+    margin-bottom: 20px;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 1000px;
+    align-items: center;
+}
+
+.top-main-container {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.bottom-main-container {
+    display: flex;
+    max-width: 1000px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+}
+
+figure img {
+    height: 200px;
+    width: 300px;
+    margin-top: 30px;
+}
+
+figcaption {
+    margin-top: 10px;
+}
